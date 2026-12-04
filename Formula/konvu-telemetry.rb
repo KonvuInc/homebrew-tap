@@ -3,8 +3,8 @@ class KonvuTelemetry < Formula
 
   desc "Local-first usage monitor for Claude Code and Codex CLI"
   homepage "https://github.com/KonvuInc/konvu-telemetry"
-  url "https://github.com/KonvuInc/konvu-telemetry/releases/download/v1.0.7/konvu_telemetry-1.0.7.tar.gz"
-  sha256 "42756add2cc1c6a3b254ef6ace7f693b4ff1e04075bc4363f7d8d63326e2e7a1"
+  url "https://github.com/KonvuInc/konvu-telemetry/releases/download/v1.1.0/konvu_telemetry-1.1.0.tar.gz"
+  sha256 "076de2c697166d0b668a6c58b2ecff63b35fd0cf28515ce1fe92cfdb0daf6748"
   license "MIT"
 
   depends_on "rust" => :build # for tiktoken
